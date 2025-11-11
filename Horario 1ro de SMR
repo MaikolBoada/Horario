@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+    
+</head>
+
+<body>
+    <p>Instituto:La Providencia</p>
+    <table>
+        <style>
+            p{
+                font-size: 25px;
+                color: brown;
+                font-size: 25px;
+
+            }
+        </style>
+        Leyenda: <ul> <li><span>APOF-Aplicaciones Ofimaticas</span></li>
+                      <li><span>AW-Aplicaciones Web</span></li>
+                      <li><span>SOM-Sistemas operativos monopuestos</span></li>
+                      <li><span>RL-Redes Locales</span></li>
+                      <li><span>ING-Ingles</span></li>
+                      <li><span>IPE-Itinerario para la empleabilidad</span></li>
+
+
+
+        </ul>
+    </table>
+
+
+
+    <table>
+        <tr>
+        
+            <th>Lunes</th>
+            <th>Martes</th>
+            <th>Miercoles</th>
+            <th>Jueves</th>
+            <th>Viernes</th>
+            <th>Horarios</th>
+
+        </tr>
+        <tr>
+            <td>APOF</td>
+            <td>AW</td>
+            <td>IPE</td>
+            <td>IPE</td>
+            <td>SOM</td>
+            <th>8:40-9:30</th>
+
+        </tr>
+        <tr>
+            <td>AW</td>
+            <td>ING</td>
+            <td>RL</td>
+            <td>SOM</td>
+            <td>SOM</td>
+            <th>9:30-10:20</th>
+        </tr>
+        <tr>
+            <td>SOM</td>
+            <td>ING</td>
+            <td>RL</td>
+            <td>AW</td>
+            <td>APOF</td>
+            <th>10:40-11:30</th>
+        </tr>
+        <tr>
+            <td>RL</td>
+            <td>RL</td>
+            <td>SOM</td>
+            <td>APOF</td>
+            <td>APOF</td>
+            <th>11:30-12:20</th>
+
+        </tr>
+        <tr>
+            <td>RL</td>
+            <td>SOM</td>
+            <td>SOM</td>
+            <td>ING</td>
+            <td>IPE</td>
+            <th>12:30-13:20</th>
+        </tr>
+        <tr>
+            <td>ING</td>
+            <td>APOF</td>
+            <td>APOF</td>
+            <td>RL</td>
+            <td>RL</td>
+            <th>13:20-14:10</th>
+        </tr>
+    </table>
+
+</body>
+
+</html>
